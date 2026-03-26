@@ -1,0 +1,21 @@
+{
+  "fantasy": [
+    "fantasy_001.ssp"
+  ],
+  "horror": [
+    "horror_001.ssp",
+    "horror_002.ssp",
+    "horror_003.ssp",
+    "horror_004.ssp",
+    "horror_005.ssp",
+    "horror_006.ssp",
+    "horror_007.ssp",
+    "horror_008.ssp",
+    "horror_009.ssp",
+    "horror_010.ssp",
+    "horror_011.ssp"
+  ],
+  "scifi": [
+    "scifi_001.ssp"
+  ]
+}
