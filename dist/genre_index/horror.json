@@ -1,0 +1,18 @@
+{
+  "genre": "horror",
+  "stories": [
+    {
+      "id": "horror_001",
+      "title": "The Last Broadcast",
+      "syn": "A late-night radio host receives calls from listeners who shouldn't exist. As the night deepens, she realizes she's been broadcasting to the dead.",
+      "min": 5,
+      "pro": false,
+      "tags": [
+        "supernatural",
+        "psychological",
+        "atmospheric",
+        "radio"
+      ]
+    }
+  ]
+}

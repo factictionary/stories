@@ -1,0 +1,85 @@
+{
+  "genre": "fantasy",
+  "version": "1.2",
+  "stories": [
+    {
+      "id": "fantasy_001",
+      "schemaVersion": "1.0",
+      "title": "The Cartographer of Forgotten Roads",
+      "genre": "fantasy",
+      "synopsis": "A mapmaker discovers that every road she draws becomes real — and the city she sketched in the margins of her atlas is now hunting her.",
+      "estimatedMinutes": 6,
+      "tags": [
+        "magic",
+        "maps",
+        "urban-fantasy",
+        "chase"
+      ],
+      "ageRating": "13+",
+      "isPremium": false,
+      "content": "You have been drawing roads since before you could write your own name. Your mother called it a gift. The guild calls it a certification. The thing that has been following you through the market streets of Velorn for the past three hours calls it something else entirely — a threat.\n\nYour satchel slaps against your hip as you duck beneath a hanging rack of copper lanterns. The market throngs with evening buyers, oblivious to the figure in the grey coat that mirrors your every turn. You learned about it the hard way: draw something, and it becomes real. Draw a bridge and timber appears over the ravine. Draw a garden and wildflowers crack through cobblestone. The guild exploited this for fifteen years, building an empire one map at a time.\n\nBut last week, cramped and exhausted during the census contract, you made a mistake.\n\nYou sketched a city in the margins.\n\nJust doodling — eight blocks of cramped streets, a plaza with a fountain, a tower with an eye at its summit. You were half asleep. You forgot to smudge it out before handing in the parchment. And now the city exists somewhere. And it appears to have sent a representative.\n\nYou cut left down an alley that smells of fish and vinegar. At the far end, you pull out your travelling journal and with three quick strokes add a new passage — a hidden arch at the alley's midpoint, connecting to the tanners' quarter. You push through stone that gives like curtain fabric and emerge gasping into torchlight.\n\nBehind you, the arch vanishes.\n\nYou lean against a tannery wall and catch your breath. Your fingers are ink-stained past the knuckles. Your heart drums against your ribs.\n\nThe journal falls open to the offending page. Velorn's census maps on the front, but in the margins — your city. The Marginal City, you have taken to calling it. And there, in the center of the plaza you drew, in handwriting that is not yours, are four words scratched in dried black ink.\n\nWe want you back.\n\nBack. As if you had been there before. As if the city knows you because you are the one who made it, street by cobbled street, in the margins of an overdue contract.\n\nA sound behind you. The grey-coated figure steps through a wall as though walls mean nothing to it. Its face, where a face should be, is a map. A beautiful, intricate map of a city you recognize.\n\n\"Cartographer.\" Its voice is the sound of pen nib on parchment. \"Your city calls for its maker. It is incomplete. The tower has no door. The fountain has no water. The people have no names.\"\n\nYou look down at your journal. Your hand is already moving, drawing without your permission, the pen guided by something old and hungry and entirely yours.\n\nYou are drawing a door for the tower.\n\n\"If I come,\" you say carefully, \"will you let the people of Velorn be?\"\n\n\"Velorn is a real city,\" it replies. \"It does not need you. Ours does.\"\n\nThe map on its face shifts, and you see the fountain you drew, dry and cracked, and the plaza empty, and the eight blocks of streets waiting. Waiting for the cartographer who made them to come and make them live.\n\nYou cap your pen.\n\nYou put your journal in your satchel.\n\nAnd then, because you have always been more curious than afraid, you take the grey-coated figure's outstretched hand and let it draw you out of the world like ink lifting from wet paper.\n\nBehind you, Velorn hums on. Tomorrow, the guild will find your desk empty, your certifications neatly stacked, and a note in the margin of the census report.\n\nGone to finish a map. Will return when the fountain runs.\n\nThe fountain, it turns out, runs beautifully.",
+      "soundCues": [
+        {
+          "wordIndex": 0,
+          "effect": "marketplace",
+          "volume": 0.35,
+          "loop": true
+        },
+        {
+          "wordIndex": 45,
+          "effect": "mystery_chord",
+          "volume": 0.3,
+          "loop": false
+        },
+        {
+          "wordIndex": 110,
+          "effect": "wind",
+          "volume": 0.25,
+          "loop": false
+        },
+        {
+          "wordIndex": 200,
+          "effect": "dramatic_sting",
+          "volume": 0.5,
+          "loop": false
+        },
+        {
+          "wordIndex": 290,
+          "effect": "tension_rise",
+          "volume": 0.4,
+          "loop": false
+        },
+        {
+          "wordIndex": 380,
+          "effect": "castle_hall",
+          "volume": 0.3,
+          "loop": true
+        },
+        {
+          "wordIndex": 460,
+          "effect": "mystery_chord",
+          "volume": 0.45,
+          "loop": false
+        },
+        {
+          "wordIndex": 530,
+          "effect": "dramatic_sting",
+          "volume": 0.6,
+          "loop": false
+        },
+        {
+          "wordIndex": 600,
+          "effect": "gentle_breeze",
+          "volume": 0.35,
+          "loop": false
+        },
+        {
+          "wordIndex": 660,
+          "effect": "victory_fanfare",
+          "volume": 0.4,
+          "loop": false
+        }
+      ]
+    }
+  ]
+}

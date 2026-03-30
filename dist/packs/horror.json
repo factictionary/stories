@@ -1,0 +1,91 @@
+{
+  "genre": "horror",
+  "version": "1.2",
+  "stories": [
+    {
+      "id": "horror_001",
+      "schemaVersion": "1.2",
+      "title": "The Last Broadcast",
+      "genre": "horror",
+      "synopsis": "A late-night radio host receives calls from listeners who shouldn't exist. As the night deepens, she realizes she's been broadcasting to the dead.",
+      "estimatedMinutes": 5,
+      "tags": [
+        "supernatural",
+        "psychological",
+        "atmospheric",
+        "radio"
+      ],
+      "ageRating": "13+",
+      "isPremium": false,
+      "soundCues": [
+        {
+          "wordIndex": 0,
+          "effect": "thunder",
+          "volume": 0.6,
+          "loop": false
+        },
+        {
+          "wordIndex": 8,
+          "effect": "rain",
+          "volume": 0.35,
+          "loop": true
+        },
+        {
+          "wordIndex": 58,
+          "effect": "mystery_chord",
+          "volume": 0.4,
+          "loop": false
+        },
+        {
+          "wordIndex": 130,
+          "effect": "tension_rise",
+          "volume": 0.45,
+          "loop": false
+        },
+        {
+          "wordIndex": 240,
+          "effect": "horror_screech",
+          "volume": 0.35,
+          "loop": false
+        },
+        {
+          "wordIndex": 320,
+          "effect": "wind",
+          "volume": 0.4,
+          "loop": true
+        },
+        {
+          "wordIndex": 410,
+          "effect": "dramatic_sting",
+          "volume": 0.6,
+          "loop": false
+        },
+        {
+          "wordIndex": 480,
+          "effect": "heartbeat",
+          "volume": 0.5,
+          "loop": true
+        },
+        {
+          "wordIndex": 540,
+          "effect": "horror_screech",
+          "volume": 0.7,
+          "loop": false
+        },
+        {
+          "wordIndex": 620,
+          "effect": "tension_rise",
+          "volume": 0.55,
+          "loop": false
+        },
+        {
+          "wordIndex": 710,
+          "effect": "mystery_chord",
+          "volume": 0.5,
+          "loop": false
+        }
+      ],
+      "content": "[E:narrator]The storm outside hammers the station windows as you settle into the booth for your midnight shift. You are the voice of WKDR, the only station still brave enough to run live calls after dark. Rain streaks down the glass. Thunder rolls across the empty parking lot. You lean into the microphone.\n\n[E:narrator]Good evening, night owls. You're listening to Midnight Confessions. The phone lines are open.\n\n[E:mysterious]The first call comes immediately. Static crackles through your headphones before a woman's voice emerges, distant and warped.\n\n[E:frightened]Hello? Can you hear me?\n\n[E:narrator]You're on the air, caller. What's on your mind tonight?\n\n[E:sad]I've been trying to reach someone. Anyone. For so long. Her voice wavers, thick with desperation. Do you know what day it is?\n\n[E:narrator]You glance at your console. It's Thursday, October 15th.\n\n[E:scared]Silence. Then: What year?\n\n[E:tense]A chill runs down your spine. 2024.\n\n[E:horrified]The woman begins to sob. No. No, that can't be right. The accident was yesterday. I was driving home in the storm, and the bridge — The line goes dead.\n\n[E:tense]You stare at the phone board. Three more lines are blinking now. You've never had this many callers at once.\n\n[E:mysterious]The second call is a man. His voice sounds like it's coming from underwater.\n\n[E:whispering]Is this the station? The one that broadcasts to both sides?\n\n[E:scared]Both sides of what?\n\n[E:mysterious]You really don't know, do you? He laughs, but there's no humor in it. Your signal reaches places no other frequency can touch. We've been listening for years. Decades. Some of us, longer.\n\n[E:tense]Your hand trembles as you reach for the disconnect button. You don't press it.\n\n[E:frightened]Who are you?\n\n[E:horrified]I drowned in Miller's Pond in 1987. The others have been here even longer. But tonight — tonight the storm is opening something. Can you feel it?\n\n[E:scared]You can. The air in the booth has grown heavy, thick with the smell of wet earth and something beneath it. Something wrong.\n\n[E:horrified]All twelve phone lines are lit now. The calls are coming too fast, voices overlapping, bleeding into each other through the speakers. A child crying for her mother. An old man describing the moment his heart stopped. A teenager recounting the crash, the fire, the screaming.\n\n[E:frightened]The lights flicker. Your computer screen glitches, displaying not your playlist but names. Hundreds of names scrolling past. Each one followed by a date.\n\n[E:scared]You recognize some of them. Local obituaries you've read over the years.\n\n[E:horrified]The temperature drops so fast you can see your breath. And then you hear it — not through the headphones, but behind you. Breathing. Wet, ragged breathing.\n\n[E:frightened]You spin around.\n\n[E:horrified]The booth is empty. But in the window's reflection, shapes crowd behind you. Pale faces pressed against nothing, mouths moving in silent pleas, eyes fixed on the microphone. On you.\n\n[E:whispering]You're the bridge, a voice whispers directly into your ear. You've always been the bridge. And now we can finally cross.\n\n[E:scared]The booth door creaks open on its own. Cold air rushes in, carrying whispers, fragments of final words, last breaths preserved in frequencies between stations.\n\n[E:tense]You should run. Every instinct screams at you to run.\n\n[E:relieved]But instead, you turn back to the microphone. Your hands are steady now. Your voice doesn't waver.\n\n[E:narrator]You're listening to Midnight Confessions, you say softly. And tonight, I'm listening to you. All of you. Tell me your stories. Tell me who you were.\n\n[E:dreamy]The whispers become voices. The voices become a chorus. And as the storm rages outside and the dead finally find their audience, you begin the longest broadcast of your life.\n\n[E:mysterious]When dawn breaks, they find you still at the microphone. Still talking. Your eyes see something far away, and you haven't stopped smiling.\n\n[E:whispering]The recordings from that night were never released. But sometimes, late at night, when the storm is just right, you can still tune in. If you listen carefully between the static.\n\n[E:horrified]They're waiting for you to call."
+    }
+  ]
+}

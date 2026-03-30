@@ -1,0 +1,18 @@
+{
+  "genre": "scifi",
+  "stories": [
+    {
+      "id": "scifi_001",
+      "title": "Signal Delay",
+      "syn": "A deep-space communications officer intercepts a distress call — but the coordinates point to a ship that was declared lost forty years ago.",
+      "min": 5,
+      "pro": true,
+      "tags": [
+        "space",
+        "mystery",
+        "time",
+        "isolation"
+      ]
+    }
+  ]
+}

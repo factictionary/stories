@@ -1,0 +1,18 @@
+{
+  "genre": "fantasy",
+  "stories": [
+    {
+      "id": "fantasy_001",
+      "title": "The Cartographer of Forgotten Roads",
+      "syn": "A mapmaker discovers that every road she draws becomes real — and the city she sketched in the margins of her atlas is now hunting her.",
+      "min": 6,
+      "pro": false,
+      "tags": [
+        "magic",
+        "maps",
+        "urban-fantasy",
+        "chase"
+      ]
+    }
+  ]
+}

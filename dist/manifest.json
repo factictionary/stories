@@ -1,0 +1,17 @@
+{
+  "fantasy": {
+    "pack": "packs/fantasy.json",
+    "idx": "genre_index/fantasy.json",
+    "count": 1
+  },
+  "horror": {
+    "pack": "packs/horror.json",
+    "idx": "genre_index/horror.json",
+    "count": 1
+  },
+  "scifi": {
+    "pack": "packs/scifi.json",
+    "idx": "genre_index/scifi.json",
+    "count": 1
+  }
+}

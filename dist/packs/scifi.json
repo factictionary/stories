@@ -1,0 +1,91 @@
+{
+  "genre": "scifi",
+  "version": "1.2",
+  "stories": [
+    {
+      "id": "scifi_001",
+      "schemaVersion": "1.0",
+      "title": "Signal Delay",
+      "genre": "scifi",
+      "synopsis": "A deep-space communications officer intercepts a distress call — but the coordinates point to a ship that was declared lost forty years ago.",
+      "estimatedMinutes": 5,
+      "tags": [
+        "space",
+        "mystery",
+        "time",
+        "isolation"
+      ],
+      "ageRating": "13+",
+      "isPremium": true,
+      "content": "The Meridian Station orbits nothing in particular. That is the point. You are stationed at the edge of the mapped systems, where signal traffic from the inner worlds is a faint murmur and the dark between stars presses against the observation ports like something breathing.\n\nYour job is to listen.\n\nAt 0340 station time, on a shift so quiet you have been alphabetising your ration packs, the receiver array lights up red. Not the soft amber of routine traffic. Red. Emergency band.\n\nYou pull on your headset and open the channel.\n\nStatic. Then, in fragments, a voice.\n\n\"—hull breach on decks three through—recommend immediate—Cassidy to any receiving station, we are—\"\n\nYou run the ID tag automatically. Thirty seconds later, the computer returns a result that makes you sit very still.\n\nCSV Cassidy. Deep survey vessel. Registry: United Exploration Corps. Last known position: Sector 7-Gamma. Declared lost with all hands — forty-one years ago.\n\nYou check the timestamp on the incoming signal. It is live. The transmission lag from the coordinates is nineteen minutes. Someone is broadcasting from that ship, right now, from a location four light-hours away.\n\nYou try to respond. Standard procedure — identify yourself, request status, dispatch coordinates to the nearest rescue relay.\n\n\"This is Meridian Station. CSV Cassidy, please confirm your status and crew count. We are receiving your distress signal.\"\n\nNineteen minutes pass. You eat half a ration bar without tasting it.\n\nThen: \"Meridian Station, thank God. This is Commander Yara Tessov, CSV Cassidy. We have eleven survivors. We have been adrift for—\" A pause. The sound of something checked, rechecked. \"For what our instruments say is three days. Please advise. What is the current stardate?\"\n\nYou close your eyes before you answer.\n\nWhen you give her the year, there is a very long silence on the other end. Longer than nineteen minutes. Long enough that you begin to think the signal has died.\n\nThen Commander Tessov speaks again, and her voice has changed. It carries something new in it, a weight that you recognise but cannot name.\n\n\"Three days,\" she says quietly. \"For us, it has been three days. We flew into the anomaly on Tuesday. We came out the other side and nothing worked right. We thought it was the instruments.\"\n\nThe anomaly. In the declassified files you have read in the slow hours of night watch, there is a note about Sector 7-Gamma. An unclassified spatial disturbance, catalogued and subsequently ignored, roughly the diameter of a small moon.\n\nThe Cassidy flew through it.\n\nThey flew through it and lost forty-one years in three days.\n\nYou spend the next nineteen minutes composing the most carefully worded message of your career. You do not use the word \"lost.\" You do not use the word \"dead.\" You use words like \"temporal displacement\" and \"significant time variance\" and \"full debrief upon arrival.\"\n\nYou do not mention that the children their crew left at home are now grandparents. That the UEC that sent them no longer exists. That their ship's design has been in the history archives for longer than most of the pilots currently flying have been alive.\n\nThat is a conversation for doctors and counselors and people trained for it.\n\nWhat you can do is guide them in.\n\n\"CSV Cassidy,\" you say, when her acknowledgement comes back, \"your navigation systems should still be functional. I am going to give you a heading. It is a long journey home. But we will talk every step of the way.\"\n\n\"Meridian,\" she says, after the delay. \"What is your name?\"\n\nYou tell her.\n\n\"Thank you,\" Commander Tessov says simply. \"Thank you for being there.\"\n\nYou settle back in your chair, adjust your headset, and begin the first of many long conversations with the past.\n\nOutside, the dark between the stars presses close. But it does not feel empty anymore.",
+      "soundCues": [
+        {
+          "wordIndex": 0,
+          "effect": "spaceship_hum",
+          "volume": 0.3,
+          "loop": true
+        },
+        {
+          "wordIndex": 55,
+          "effect": "robot_beep",
+          "volume": 0.4,
+          "loop": false
+        },
+        {
+          "wordIndex": 90,
+          "effect": "tension_rise",
+          "volume": 0.45,
+          "loop": false
+        },
+        {
+          "wordIndex": 160,
+          "effect": "dramatic_sting",
+          "volume": 0.55,
+          "loop": false
+        },
+        {
+          "wordIndex": 250,
+          "effect": "mystery_chord",
+          "volume": 0.4,
+          "loop": false
+        },
+        {
+          "wordIndex": 340,
+          "effect": "warp_drive",
+          "volume": 0.35,
+          "loop": false
+        },
+        {
+          "wordIndex": 430,
+          "effect": "tension_rise",
+          "volume": 0.5,
+          "loop": false
+        },
+        {
+          "wordIndex": 510,
+          "effect": "sad_violin",
+          "volume": 0.4,
+          "loop": false
+        },
+        {
+          "wordIndex": 600,
+          "effect": "robot_beep",
+          "volume": 0.3,
+          "loop": false
+        },
+        {
+          "wordIndex": 680,
+          "effect": "soft_piano",
+          "volume": 0.35,
+          "loop": false
+        },
+        {
+          "wordIndex": 730,
+          "effect": "spaceship_hum",
+          "volume": 0.2,
+          "loop": true
+        }
+      ]
+    }
+  ]
+}
